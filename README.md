@@ -17,6 +17,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0078-subsets](https://github.com/Kimgyuilli/Algorithm/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Kimgyuilli/Algorithm/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Kimgyuilli/Algorithm/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0622-design-circular-queue](https://github.com/Kimgyuilli/Algorithm/tree/master/0622-design-circular-queue) |
 | [0654-maximum-binary-tree](https://github.com/Kimgyuilli/Algorithm/tree/master/0654-maximum-binary-tree) |
 | [0773-sliding-puzzle](https://github.com/Kimgyuilli/Algorithm/tree/master/0773-sliding-puzzle) |
 | [0804-unique-morse-code-words](https://github.com/Kimgyuilli/Algorithm/tree/master/0804-unique-morse-code-words) |
@@ -323,6 +324,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0021-merge-two-sorted-lists](https://github.com/Kimgyuilli/Algorithm/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Kimgyuilli/Algorithm/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0146-lru-cache](https://github.com/Kimgyuilli/Algorithm/tree/master/0146-lru-cache) |
+| [0622-design-circular-queue](https://github.com/Kimgyuilli/Algorithm/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/Kimgyuilli/Algorithm/tree/master/0707-design-linked-list) |
 | [1669-merge-in-between-linked-lists](https://github.com/Kimgyuilli/Algorithm/tree/master/1669-merge-in-between-linked-lists) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Kimgyuilli/Algorithm/tree/master/2181-merge-nodes-in-between-zeros) |
@@ -689,6 +691,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | ------- |
 | [0146-lru-cache](https://github.com/Kimgyuilli/Algorithm/tree/master/0146-lru-cache) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Kimgyuilli/Algorithm/tree/master/0535-encode-and-decode-tinyurl) |
+| [0622-design-circular-queue](https://github.com/Kimgyuilli/Algorithm/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/Kimgyuilli/Algorithm/tree/master/0707-design-linked-list) |
 | [1476-subrectangle-queries](https://github.com/Kimgyuilli/Algorithm/tree/master/1476-subrectangle-queries) |
 | [1603-design-parking-system](https://github.com/Kimgyuilli/Algorithm/tree/master/1603-design-parking-system) |
@@ -744,6 +747,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 ## Queue
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/Kimgyuilli/Algorithm/tree/master/0622-design-circular-queue) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Kimgyuilli/Algorithm/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Kimgyuilli/Algorithm/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Topological Sort
