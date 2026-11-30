@@ -146,6 +146,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0001-two-sum](https://github.com/Kimgyuilli/Algorithm/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Kimgyuilli/Algorithm/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Kimgyuilli/Algorithm/tree/master/0013-roman-to-integer) |
+| [0146-lru-cache](https://github.com/Kimgyuilli/Algorithm/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/Kimgyuilli/Algorithm/tree/master/0202-happy-number) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Kimgyuilli/Algorithm/tree/master/0535-encode-and-decode-tinyurl) |
 | [0771-jewels-and-stones](https://github.com/Kimgyuilli/Algorithm/tree/master/0771-jewels-and-stones) |
@@ -321,6 +322,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Kimgyuilli/Algorithm/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Kimgyuilli/Algorithm/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0146-lru-cache](https://github.com/Kimgyuilli/Algorithm/tree/master/0146-lru-cache) |
 | [1669-merge-in-between-linked-lists](https://github.com/Kimgyuilli/Algorithm/tree/master/1669-merge-in-between-linked-lists) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Kimgyuilli/Algorithm/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2326-spiral-matrix-iv](https://github.com/Kimgyuilli/Algorithm/tree/master/2326-spiral-matrix-iv) |
@@ -684,6 +686,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Kimgyuilli/Algorithm/tree/master/0146-lru-cache) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Kimgyuilli/Algorithm/tree/master/0535-encode-and-decode-tinyurl) |
 | [1476-subrectangle-queries](https://github.com/Kimgyuilli/Algorithm/tree/master/1476-subrectangle-queries) |
 | [1603-design-parking-system](https://github.com/Kimgyuilli/Algorithm/tree/master/1603-design-parking-system) |
@@ -794,4 +797,8 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Kimgyuilli/Algorithm/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Kimgyuilli/Algorithm/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
