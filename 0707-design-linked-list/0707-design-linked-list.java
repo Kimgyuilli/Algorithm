@@ -1,68 +1,51 @@
 class MyLinkedList {
-    class Node {
-        int value;
-        Node next;
 
-        Node(int value) {
-            this.value = value;
+    class Node {
+        int val;
+        Node next;
+        Node(int val) {
+            this.val = val;
         }
     }
 
-    Node head;
-    int size;
-
-    public MyLinkedList() {
-        this.head = new Node(0);
-        this.size = 0;
-    }
+    Node head = new Node(-1);
+    int size = 0;
     
     public int get(int index) {
-        Node node = find(index);
-        return node != null ? node.value : -1;
+        if(index < 0 || index >= size) return -1;
+        return findPrevNode(index).next.val;
     }
     
     public void addAtHead(int val) {
-        Node newNode = new Node(val);
-        insert(head, newNode);
+        addAtIndex(0, val);
     }
     
     public void addAtTail(int val) {
-        Node tail = find(size - 1);
-        Node newNode = new Node(val);
-        insert(tail, newNode);
+        addAtIndex(size, val);
     }
     
     public void addAtIndex(int index, int val) {
-        Node prev = find(index - 1);
-        if(prev == null) return;
-        Node newNode = new Node(val);
-        insert(prev, newNode);
+        if(index < 0 || index > size) return;
+        Node prev = findPrevNode(index);
+        Node node = new Node(val);
+        if(prev.next != null) node.next = prev.next;
+        prev.next = node;
+        size++;
     }
     
     public void deleteAtIndex(int index) {
-        Node prev = find(index - 1);
-        if(prev == null || prev.next == null) return;
-
+        if(index < 0 || index >= size) return;
+        Node prev = findPrevNode(index);
         prev.next = prev.next.next;
         size--;
     }
 
-    private Node find(int index) {
-        if(index >= size) return null;
-        int idx = -1;
+    private Node findPrevNode(int index) { // index는 이 함수 호출 전 검증되어야 함
         Node cur = head;
-        while(cur != null) {
-            if(idx == index) break;
+        for(int idx = 0; idx < index; idx++) {
             cur = cur.next;
-            idx++;
         }
         return cur;
-    }
-
-    private void insert(Node prev, Node cur) {
-        cur.next = prev.next;
-        prev.next = cur;
-        size++;
     }
 }
 
