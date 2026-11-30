@@ -323,6 +323,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0021-merge-two-sorted-lists](https://github.com/Kimgyuilli/Algorithm/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Kimgyuilli/Algorithm/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0146-lru-cache](https://github.com/Kimgyuilli/Algorithm/tree/master/0146-lru-cache) |
+| [0707-design-linked-list](https://github.com/Kimgyuilli/Algorithm/tree/master/0707-design-linked-list) |
 | [1669-merge-in-between-linked-lists](https://github.com/Kimgyuilli/Algorithm/tree/master/1669-merge-in-between-linked-lists) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Kimgyuilli/Algorithm/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2326-spiral-matrix-iv](https://github.com/Kimgyuilli/Algorithm/tree/master/2326-spiral-matrix-iv) |
@@ -688,6 +689,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | ------- |
 | [0146-lru-cache](https://github.com/Kimgyuilli/Algorithm/tree/master/0146-lru-cache) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Kimgyuilli/Algorithm/tree/master/0535-encode-and-decode-tinyurl) |
+| [0707-design-linked-list](https://github.com/Kimgyuilli/Algorithm/tree/master/0707-design-linked-list) |
 | [1476-subrectangle-queries](https://github.com/Kimgyuilli/Algorithm/tree/master/1476-subrectangle-queries) |
 | [1603-design-parking-system](https://github.com/Kimgyuilli/Algorithm/tree/master/1603-design-parking-system) |
 ## Heap (Priority Queue)
