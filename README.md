@@ -19,6 +19,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Kimgyuilli/Algorithm/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0622-design-circular-queue](https://github.com/Kimgyuilli/Algorithm/tree/master/0622-design-circular-queue) |
 | [0654-maximum-binary-tree](https://github.com/Kimgyuilli/Algorithm/tree/master/0654-maximum-binary-tree) |
+| [0706-design-hashmap](https://github.com/Kimgyuilli/Algorithm/tree/master/0706-design-hashmap) |
 | [0773-sliding-puzzle](https://github.com/Kimgyuilli/Algorithm/tree/master/0773-sliding-puzzle) |
 | [0804-unique-morse-code-words](https://github.com/Kimgyuilli/Algorithm/tree/master/0804-unique-morse-code-words) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/Kimgyuilli/Algorithm/tree/master/0807-max-increase-to-keep-city-skyline) |
@@ -150,6 +151,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0146-lru-cache](https://github.com/Kimgyuilli/Algorithm/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/Kimgyuilli/Algorithm/tree/master/0202-happy-number) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Kimgyuilli/Algorithm/tree/master/0535-encode-and-decode-tinyurl) |
+| [0706-design-hashmap](https://github.com/Kimgyuilli/Algorithm/tree/master/0706-design-hashmap) |
 | [0771-jewels-and-stones](https://github.com/Kimgyuilli/Algorithm/tree/master/0771-jewels-and-stones) |
 | [0804-unique-morse-code-words](https://github.com/Kimgyuilli/Algorithm/tree/master/0804-unique-morse-code-words) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Kimgyuilli/Algorithm/tree/master/1074-number-of-submatrices-that-sum-to-target) |
@@ -325,6 +327,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Kimgyuilli/Algorithm/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0146-lru-cache](https://github.com/Kimgyuilli/Algorithm/tree/master/0146-lru-cache) |
 | [0622-design-circular-queue](https://github.com/Kimgyuilli/Algorithm/tree/master/0622-design-circular-queue) |
+| [0706-design-hashmap](https://github.com/Kimgyuilli/Algorithm/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/Kimgyuilli/Algorithm/tree/master/0707-design-linked-list) |
 | [1669-merge-in-between-linked-lists](https://github.com/Kimgyuilli/Algorithm/tree/master/1669-merge-in-between-linked-lists) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Kimgyuilli/Algorithm/tree/master/2181-merge-nodes-in-between-zeros) |
@@ -692,6 +695,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0146-lru-cache](https://github.com/Kimgyuilli/Algorithm/tree/master/0146-lru-cache) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Kimgyuilli/Algorithm/tree/master/0535-encode-and-decode-tinyurl) |
 | [0622-design-circular-queue](https://github.com/Kimgyuilli/Algorithm/tree/master/0622-design-circular-queue) |
+| [0706-design-hashmap](https://github.com/Kimgyuilli/Algorithm/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/Kimgyuilli/Algorithm/tree/master/0707-design-linked-list) |
 | [1476-subrectangle-queries](https://github.com/Kimgyuilli/Algorithm/tree/master/1476-subrectangle-queries) |
 | [1603-design-parking-system](https://github.com/Kimgyuilli/Algorithm/tree/master/1603-design-parking-system) |
@@ -705,6 +709,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 |  |
 | ------- |
 | [0535-encode-and-decode-tinyurl](https://github.com/Kimgyuilli/Algorithm/tree/master/0535-encode-and-decode-tinyurl) |
+| [0706-design-hashmap](https://github.com/Kimgyuilli/Algorithm/tree/master/0706-design-hashmap) |
 ## Monotonic Stack
 |  |
 | ------- |
